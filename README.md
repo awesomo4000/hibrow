@@ -29,7 +29,7 @@ An agent can launch a browser, navigate, run JavaScript, read the page back as s
 
 ## Install
 
-Requires [Zig 0.17.0](https://ziglang.org/download/) (exactly):
+Requires [Zig 0.17.1](https://ziglang.org/download/):
 
 ```bash
 git clone https://github.com/awesomo4000/hibrow.git
@@ -38,7 +38,7 @@ zig build -Doptimize=.ReleaseFast
 cp ./zig-out/bin/hibrow ~/.local/bin/
 ```
 
-> **Using [mise](https://mise.jdx.dev)?** `mise install` pins Zig 0.17.0, and the
+> **Using [mise](https://mise.jdx.dev)?** `mise install` pins Zig 0.17.1, and the
 > tasks handle everything: `mise run build`, `mise run test`, `mise run e2e`,
 > `mise run run -- --help`. The macOS SDK workaround below is applied automatically.
 
@@ -107,7 +107,7 @@ A background **gateway** owns the browser connections and auto-starts on first u
   process command lines (`sysctl` on macOS, `/proc` on Linux, the process PEB on
   Windows); the gateway talks to the CLI over a Unix-domain socket on all three.
 - Chrome/Chromium and/or Firefox installed
-- Zig 0.17.0 exactly (to build; the output binary is standalone)
+- Zig 0.17.1 (to build; the output binary is standalone)
 
 ## License
 

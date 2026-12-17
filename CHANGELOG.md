@@ -22,7 +22,7 @@ All notable changes to hibrow will be documented in this file.
 - `tests/e2e-features.sh` runs the full dual-browser feature suite on all three platforms (Windows under Git Bash), driven uniformly by `mise run e2e`
 
 ### Changed
-- Build and language updated to Zig 0.17.0 (`minimum_zig_version = "0.17.0"`)
+- Build and language updated to Zig 0.17.1 (`minimum_zig_version = "0.17.1"`)
 - Gateway socket I/O routed through `os.sockRead` / `os.sockWriteAll` so the transport is shared across platforms
 - Browser process discovery and the home-directory lookup moved behind the `os` shims
 

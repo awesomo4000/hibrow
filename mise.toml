@@ -2,7 +2,7 @@
 # Pins the toolchain and provides build/test tasks.
 
 [tools]
-zig = "0.17.0"
+zig = "0.17.1"
 
 # NOTE: the macOS SDK workaround (DEVELOPER_DIR=/dev/null) is applied per-build-
 # task below, NOT in a project-wide [env]. Newer Command Line Tools SDKs

@@ -34,9 +34,9 @@ fn warnVersionSkew(daemon_build: []const u8) void {
     _ = daemon_build;
     std.debug.print(
         "note: the running hibrow gateway was built from a different hibrow binary than this " ++
-        "CLI (it predates a rebuild or upgrade). It keeps serving its old behavior until " ++
-        "restarted. Run 'hibrow gateway stop' to load the current version; your browsers " ++
-        "stay open.\n",
+            "CLI (it predates a rebuild or upgrade). It keeps serving its old behavior until " ++
+            "restarted. Run 'hibrow gateway stop' to load the current version; your browsers " ++
+            "stay open.\n",
         .{},
     );
 }
